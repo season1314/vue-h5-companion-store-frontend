@@ -1,0 +1,330 @@
+{
+    "name" : "77导玩",
+    "appid" : "__UNI__E58018F",
+    "description" : "",
+    "versionName" : "1.0",
+    "versionCode" : 2,
+    "transformPx" : false,
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : false,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "privacy" : {
+            "prompt" : "template", //可取值template、none
+            "template" : {}
+        },
+        //prompt取值为template时有效，用于配置模板提示框上显示的内容
+        /* 模块配置 */
+        "modules" : {
+            "OAuth" : {},
+            "Payment" : {},
+            "Share" : {},
+            "Geolocation" : {},
+            "Barcode" : {},
+            "Camera" : {},
+            "Maps" : {}
+        },
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "permissions" : [
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CALL_PHONE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+                    "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_CONTACTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_VOICEMAIL\"/>",
+                    "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_CONTACTS\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ]
+            },
+            /* ios打包配置 */
+            "ios" : {
+                "dSYMs" : false
+            },
+            /* SDK配置 */
+            "sdkConfigs" : {
+                "oauth" : {
+                    "weixin" : {
+                        "appid" : "wx7c84ede33062d1e4",
+                        "appsecret" : "c47ef66d3311194da44e60387d5c1abd",
+                        "UniversalLinks" : "https://h5.qiqidaowan.shop"
+                    }
+                },
+                "payment" : {
+                    "weixin" : {
+                        "appid" : "wx7c84ede33062d1e4",
+                        "UniversalLinks" : "https://h5.qiqidaowan.shop"
+                    },
+                    "alipay" : {
+                        "__platform__" : [ "ios", "android" ]
+                    }
+                },
+                /* 应用发布信息 */
+                "distribute" : {
+                    /* android打包配置 */
+                    "android" : {
+                        "permissions" : [
+                            "<uses-feature android:name=\"android.hardware.camera\"/>",
+                            "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                            "<uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\"/>",
+                            "<uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\"/>",
+                            "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                            "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                            "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                            "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                            "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                            "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                            "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                            "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+                            "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                            "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>",
+                            "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                            "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>"
+                        ]
+                    },
+                    /* ios打包配置 */
+                    "ios" : {},
+                    /* SDK配置 */
+                    "sdkConfigs" : {
+                        "oauth" : {
+                            "weixin" : {
+                                "appid" : "wx7c84ede33062d1e4",
+                                "appsecret" : "c47ef66d3311194da44e60387d5c1abd",
+                                "UniversalLinks" : "https://h5.qiqidaowan.shop"
+                            }
+                        },
+                        "payment" : {
+                            "weixin" : {
+                                "appid" : "wx7c84ede33062d1e4",
+                                "UniversalLinks" : "https://h5.qiqidaowan.shop"
+                            }
+                        },
+                        "share" : {
+                            "weixin" : {
+                                "appid" : "wx7c84ede33062d1e4",
+                                "UniversalLinks" : "https://h5.qiqidaowan.shop"
+                            }
+                        },
+                        "ad" : {},
+                        "geolocation" : {}
+                    },
+                    "splashscreen" : {
+                        "ios" : {
+                            "iphone" : {
+                                "portrait-896h@3x" : "splash/1242+2688.png",
+                                "portrait-896h@2x" : "splash/828+1792.png",
+                                "iphonex" : "splash/1125+2436.png",
+                                "retina55" : "splash/1142+2208.png",
+                                "retina47" : "splash/750+1334.png",
+                                "retina40" : "splash/640+1136.png",
+                                "retina35" : "splash/640+960.png"
+                            }
+                        },
+                        "android" : {
+                            "hdpi" : "splash/480+762.png",
+                            "xhdpi" : "splash/720+1242.png",
+                            "xxhdpi" : "splash/1080+1882.png"
+                        },
+                        "iosStyle" : "common"
+                    },
+                    "icons" : {
+                        "android" : {
+                            "hdpi" : "icons/72x72.png",
+                            "xhdpi" : "icons/96x96.png",
+                            "xxhdpi" : "icons/144x144.png",
+                            "xxxhdpi" : "icons/192x192.png"
+                        },
+                        "ios" : {
+                            "appstore" : "icons/1024x1024.png",
+                            "ipad" : {
+                                "app" : "icons/76x76.png",
+                                "app@2x" : "icons/152x152.png",
+                                "notification" : "icons/20x20.png",
+                                "notification@2x" : "icons/40x40.png",
+                                "proapp@2x" : "icons/167x167.png",
+                                "settings" : "icons/29x29.png",
+                                "settings@2x" : "icons/58x58.png",
+                                "spotlight" : "icons/40x40.png",
+                                "spotlight@2x" : "icons/80x80.png"
+                            },
+                            "iphone" : {
+                                "app@2x" : "icons/120x120.png",
+                                "app@3x" : "icons/180x180.png",
+                                "notification@2x" : "icons/40x40.png",
+                                "notification@3x" : "icons/60x60.png",
+                                "settings@2x" : "icons/58x58.png",
+                                "settings@3x" : "icons/87x87.png",
+                                "spotlight@2x" : "icons/80x80.png",
+                                "spotlight@3x" : "icons/120x120.png"
+                            }
+                        }
+                    }
+                },
+                "ad" : {},
+                "geolocation" : {
+                    "amap" : {
+                        "__platform__" : [ "ios", "android" ],
+                        "appkey_ios" : "62a9a2b971519d5fc0c1268372881ece",
+                        "appkey_android" : "62a9a2b971519d5fc0c1268372881ece"
+                    }
+                },
+                "maps" : {
+                    "amap" : {
+                        "appkey_ios" : "62a9a2b971519d5fc0c1268372881ece",
+                        "appkey_android" : "62a9a2b971519d5fc0c1268372881ece"
+                    }
+                }
+            },
+            "quickapp" : {},
+            "mp-weixin" : {
+                "appid" : "wx604d2ea4702620d2",
+                "setting" : {
+                    "urlCheck" : true,
+                    "postcss" : true,
+                    "minified" : true
+                },
+                "ad" : {},
+                "geolocation" : {}
+            },
+            "splashscreen" : {
+                "ios" : {
+                    "iphone" : {
+                        "portrait-896h@3x" : "splash/1242+2688.png",
+                        "portrait-896h@2x" : "splash/828+1792.png",
+                        "iphonex" : "splash/1125+2436.png",
+                        "retina55" : "splash/1142+2208.png",
+                        "retina47" : "splash/750+1334.png",
+                        "retina40" : "splash/640+1136.png",
+                        "retina35" : "splash/640+960.png"
+                    }
+                },
+                "android" : {
+                    "hdpi" : "",
+                    "xhdpi" : "",
+                    "xxhdpi" : ""
+                },
+                "iosStyle" : "common",
+                "useOriginalMsgbox" : true,
+                "androidStyle" : "default"
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "",
+                    "xhdpi" : "",
+                    "xxhdpi" : "",
+                    "xxxhdpi" : ""
+                },
+                "ios" : {
+                    "appstore" : "",
+                    "ipad" : {
+                        "app" : "",
+                        "app@2x" : "",
+                        "notification" : "",
+                        "notification@2x" : "",
+                        "proapp@2x" : "",
+                        "settings" : "",
+                        "settings@2x" : "",
+                        "spotlight" : "",
+                        "spotlight@2x" : ""
+                    },
+                    "iphone" : {
+                        "app@2x" : "",
+                        "app@3x" : "",
+                        "notification@2x" : "",
+                        "notification@3x" : "",
+                        "settings@2x" : "",
+                        "settings@3x" : "",
+                        "spotlight@2x" : "",
+                        "spotlight@3x" : ""
+                    }
+                }
+            }
+        }
+    },
+    "quickapp" : {},
+    "mp-weixin" : {
+        "appid" : "wx604d2ea4702620d2",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true,
+        "permission" : {
+            "scope.userLocation" : {
+                "desc" : "你的位置信息将用于小程序位置接口的效果展示"
+            }
+        }
+    },
+    // "plugins" : {
+    //     // #ifdef MP-WEIXIN
+    //     "live-player-plugin" : {
+    //         "version" : "1.2.8",
+    //         "provider" : "wx2b03c6e691cd7370"
+    //     }
+    // }
+    // #endif
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true,
+        "setting" : {
+            "es6" : true
+        }
+    },
+    "h5" : {
+        "title" : "77导玩",
+        "devServer" : {
+            "disableHostCheck" : true,
+            "proxy" : {
+                "^/api" : {
+                    "target" : "https://api.qiqidaowan.shop",
+                    "changeOrigin" : true,
+                    "secure" : true,
+                    "pathRewrite" : {
+                        "^/api" : "/api"
+                    }
+                }
+            }
+        },
+        "router" : {
+            "mode" : "history"
+        },
+        "sdkConfigs" : {
+            "maps" : {
+                "qqmap" : {
+                    "key" : "XOLBZ-2DMWB-E5CUM-JTZPZ-T7LK3-SSF2Q"
+                }
+            }
+        },
+        "domain" : "h5.yixiang.co"
+    }
+}

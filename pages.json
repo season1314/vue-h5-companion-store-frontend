@@ -1,0 +1,284 @@
+{
+    "pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+        {
+            "path": "pages/home/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "77导玩"
+
+
+            }
+        },
+
+        // {
+        //     "path": "pages/Loading/index",
+        //     "style": {
+        //         // "navigationBarTitleText": "77导玩"
+        //         "app-plus": {
+        //             "titleNView": false
+        //         }
+        //     }
+        // },
+
+        {
+            "path": "pages/user/Login/index",
+            "style": {
+                // "navigationBarTitleText": "登录"
+                "app-plus": {
+                    "titleNView": false
+                }
+
+            }
+        },
+        {
+            "path": "pages/user/topUp/index",
+            "style": {
+                // "navigationBarTitleText": "充值"
+                "app-plus": {
+                    "titleNView": false
+                }
+            }
+        },
+        {
+            "path": "pages/user/lintDetail/index",
+            "style": {
+                // "navigationBarTitleText": "明细"
+                "app-plus": {
+                    "titleNView": false
+                }
+            }
+        },
+
+
+        {
+            "path": "pages/user/StaffManagement/index",
+            "style": {
+                // "navigationBarTitleText": "员工管理"
+                "app-plus": {
+                    "titleNView": false
+                }
+            }
+        },
+        {
+            "path": "pages/order/CheckOrder/index",
+            "style": {
+                // "navigationBarTitleText": "查看订单"
+                "app-plus": {
+                    "titleNView": false
+                }
+            }
+        },
+        {
+            "path": "pages/order/OrderRecord/index",
+            "style": {
+                // "navigationBarTitleText": "订单记录"
+                "app-plus": {
+                    "titleNView": false
+                }
+            }
+        },
+        {
+            "path": "pages/user/Login/ChangeLogin",
+            "style": {
+                // "navigationBarTitleText": "登录",
+                "app-plus": {
+                    "titleNView": false
+                },
+                "navigationBarBackgroundColor": "#FF5437",
+                "navigationBarTextStyle": "white"
+            }
+        },
+
+        // {
+        //     "path": "pages/launch/index",
+        //     "style": {
+        //         "app-plus": {
+        //             "titleNView": false
+        //         }
+        //         // "navigationBarTitleText": "首页"
+        //     }
+        // },
+
+        {
+            "path": "pages/user/agreeMent/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "协议"
+
+
+            }
+        },
+
+
+        {
+            "path": "pages/user/evaluate/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "评价"
+
+
+            }
+        },
+
+
+
+
+
+
+
+        {
+            "path": "pages/shop/GoodsClass/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "77导玩"
+            }
+        },
+
+
+
+        {
+            "path": "pages/NotDefined/index",
+            "style": {
+                // "navigationBarTitleText": "404"
+                "app-plus": {
+                    "titleNView": false
+                }
+            }
+        },
+        {
+            "path": "pages/user/User/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "我的"
+            }
+        },
+
+
+
+
+
+        {
+            "path": "pages/user/BindingPhone/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "实名认证"
+            }
+        },
+
+
+
+
+        {
+            "path": "pages/user/PersonalData/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "个人资料"
+            }
+        },
+        {
+            "path": "pages/user/applyOrder/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "申请接单"
+            }
+        },
+
+        {
+            "path": "pages/mapA/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "地图"
+            }
+        },
+
+
+        {
+            "path": "pages/order/MyOrder/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "我的订单"
+            }
+        },
+
+        {
+            "path": "pages/order/OrderDetails/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "订单详情"
+            }
+        },
+
+        // {
+        //     "path": "pages/order/OrderSubmission/index",
+        //     "style": {
+        //         "app-plus": {
+        //             "titleNView": false
+        //         }
+        //         // "navigationBarTitleText": "提交订单"
+        //     }
+        // },
+        {
+            "path": "pages/order/PaymentStatus/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "支付状态"
+            }
+        },
+
+
+        {
+            "path": "pages/map/index",
+            "style": {
+                "app-plus": {
+                    "titleNView": false
+                }
+                // "navigationBarTitleText": "地图"
+            }
+        }
+        // {
+        //     "path": "pages/shop/Live/LiveList/index",
+        //     "style": {
+        //         "navigationBarTitleText": "直播列表"
+        //     }
+        // }
+    ],
+    "easycom": {
+        "autoscan": true,
+        "custom": {
+            "tui-(.*)": "@/components/tui-$1/tui-$1.vue",
+            "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+        }
+    },
+    "globalStyle": {
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#F8F8F8",
+        "backgroundColor": "#EEEEEE",
+        "navigationStyle": "default"
+    }
+
+}

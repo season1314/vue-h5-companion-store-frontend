@@ -1,0 +1,1 @@
+export const VUE_APP_API_URL = 'https://api.qiqidaowan.shop/'
